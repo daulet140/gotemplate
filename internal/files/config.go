@@ -9,7 +9,7 @@ func generateConfigJsonFile(config cfg.Config) (string, error) {
 	if config.Auth {
 		configJsonTemplate += `,
 		"auth": {
-			"service_url": "https://auth2-staging.1cb.kz",
+			"service_url": "https://auth.example.com",
 				"check_method_url": "/v1/check",
 				"client_check_method_url": "/v1/client/check",
 				"is_valid_method_url": "/v1/isvalid",
