@@ -1,5 +1,7 @@
 # gotemplate
 
+[![CI](https://github.com/daulet140/gotemplate/actions/workflows/ci.yml/badge.svg)](https://github.com/daulet140/gotemplate/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE) [![Go Report Card](https://goreportcard.com/badge/github.com/daulet140/gotemplate)](https://goreportcard.com/report/github.com/daulet140/gotemplate)
+
 A CLI that scaffolds a production-style **Go REST service** in one command, so a new microservice
 starts with the same layered layout, logging, config and DB access as the rest of the fleet.
 
